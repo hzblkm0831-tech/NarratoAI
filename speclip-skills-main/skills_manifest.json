@@ -1,0 +1,69 @@
+{
+  "version": "1.0.0",
+  "updated_at": "2026-08-05",
+  "skills": [
+    {
+      "id": "author-hardcore-war-explainer",
+      "name": "硬核战争影评解说风",
+      "category": "content_style",
+      "path": "short-drama-video/author-hardcore-war-explainer/SKILL.md",
+      "description": "基于《2022》等爆款俄乌战争影评逆向拆解出的战术停帧科普与人性洞察解说风格。"
+    },
+    {
+      "id": "drama-explainer",
+      "name": "短剧解说成片技能",
+      "category": "editing_pipeline",
+      "path": "short-drama-video/drama-explainer/SKILL.md",
+      "description": "短剧二创解说，保留戏眼台词原声(OST=1)，旁白串联剧情(OST=0)，生成标准分镜JSON。"
+    },
+    {
+      "id": "short-drama-commentary",
+      "name": "字幕优先短剧解说结构设计",
+      "category": "content_style",
+      "path": "short-drama-video/short-drama-commentary/SKILL.md",
+      "description": "拆解优秀短剧解说字幕，基于 Beat Sheet 规划原声与旁白插片计划。"
+    },
+    {
+      "id": "drama-script-writer",
+      "name": "悬疑解说文案创作",
+      "category": "content_style",
+      "path": "short-drama-video/drama-script-writer/SKILL.md",
+      "description": "借鉴《豺狼的日子》风格，撰写极简、冷峻、高张力与强悬念的解说文案。"
+    },
+    {
+      "id": "portrait-subtitle-layout",
+      "name": "9:16 竖屏字幕排版",
+      "category": "rendering_layout",
+      "path": "short-drama-video/portrait-subtitle-layout/SKILL.md",
+      "description": "抖音/小红书 9:16 竖屏视频安全区避让，遮盖原剧硬字幕与双排描边优化。"
+    },
+    {
+      "id": "landscape-subtitle-layout",
+      "name": "16:9 横屏字幕排版",
+      "category": "rendering_layout",
+      "path": "short-drama-video/landscape-subtitle-layout/SKILL.md",
+      "description": "B站/YouTube 16:9 横屏电影大片感字幕烧录与底部安全边距配置。"
+    },
+    {
+      "id": "talking-head-editor",
+      "name": "口播视频精剪",
+      "category": "editing_pipeline",
+      "path": "short-drama-video/talking-head-editor/SKILL.md",
+      "description": "剔除停顿、语气词与口头禅，生成跳剪 (Jump Cut) 口播方案。"
+    },
+    {
+      "id": "ffmpeg-best-practice",
+      "name": "FFmpeg 引擎最佳实践",
+      "category": "rendering_layout",
+      "path": "short-drama-video/ffmpeg-best-practice/SKILL.md",
+      "description": "FFmpeg 高兼容 MP4 导出规范、多音轨混音与硬件加速降级决策。"
+    },
+    {
+      "id": "skill-creator",
+      "name": "Skill 模板创建指南",
+      "category": "meta",
+      "path": "short-drama-video/skill-creator/SKILL.md",
+      "description": "元技能，指导用户为新频道或新风格快速开发全新的 SKILL 规范。"
+    }
+  ]
+}
